@@ -1,0 +1,12 @@
+# 虚拟环境
+.venv/
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# 日志/临时文件
+*.log
+tmp/
+# 操作系统文件
+.DS_Store  # macOS 特有隐藏文件，必须过滤
