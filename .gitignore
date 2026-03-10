@@ -10,3 +10,9 @@ __pycache__/
 tmp/
 # 操作系统文件
 .DS_Store  # macOS 特有隐藏文件，必须过滤
+# 训练模型和数据
+models/
+*.npz
+*.png
+# Jupyter Notebook检查点
+.ipynb_checkpoints/
